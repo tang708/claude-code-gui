@@ -1,0 +1,14 @@
+{
+  "name": "claude-code-gui",
+  "version": "1.0.0",
+  "description": "Visual frontend for Claude Code CLI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "node-pty": "^1.0.0",
+    "socket.io": "^4.7.0"
+  }
+}
